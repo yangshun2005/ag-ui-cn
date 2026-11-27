@@ -1,10 +1,10 @@
 > **[中文化] ag-ui**
 >
 > 此项目是 [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) 的中文翻译版本。
-> - 原项目 Stars: 20219
+> - 原项目 Stars: 21908
 > - 主语言: TypeScript
 > - 许可证: MIT
-> - 翻译日期: 2026-11-18
+> - 翻译日期: 2026-11-27
 > - 原始 README: [README_en.md](README_en.md)
 >
 > 说明：下方 README 正文为**原项目文档的中文翻译**，力求忠于原文；本页顶部的「中文快速上手」为**面向中文用户的补充导读**（非原文内容），目的是让你不用读完整篇 README 就能先把项目跑起来。
